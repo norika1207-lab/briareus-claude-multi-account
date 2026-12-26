@@ -10,7 +10,7 @@ Claudeのアカウントを2つでも3つでも、それぞれ別のウインド
 
 ### [macOS版をダウンロード](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) · [ブラウザで試す](https://briareus.argonixy.com/demo.html) · [公式サイト](https://briareus.argonixy.com/)
 
-7日間は無料で、ライセンスキーも不要です。その後はUS$19の買い切りで、お持ちのすべてのMacで使えます。
+7日間は無料で、ライセンスキーも不要です。その後は[US$19の買い切り](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr)で、お持ちのすべてのMacで使えます。
 
 > アプリ、公式サイト、ブラウザ版デモの表示は、現在は繁体字中国語です。下の画面には日本語の説明を付けています。
 

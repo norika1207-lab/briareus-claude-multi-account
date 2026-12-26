@@ -10,7 +10,7 @@ When you move from one account to another, your Claude Code sessions come with y
 
 ### [Download for macOS](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) · [Try it in your browser](https://briareus.argonixy.com/demo.html) · [Website](https://briareus.argonixy.com/)
 
-Free for 7 days with no license key. Then US$19 once, for every Mac you own.
+Free for 7 days with no license key. Then [US$19 once](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr), for every Mac you own.
 
 > The app, the website and the browser demo are currently in Traditional Chinese. The screenshots below have English captions.
 

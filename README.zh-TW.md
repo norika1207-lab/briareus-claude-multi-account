@@ -10,7 +10,7 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 
 ### [下載 macOS 版](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) · [在網頁上試玩](https://briareus.argonixy.com/demo.html) · [官方網站](https://briareus.argonixy.com/)
 
-免費試用 7 天，不用授權碼。之後 US$19 買斷，你的每一台 Mac 都能用。
+免費試用 7 天，不用授權碼。之後 [US$19 買斷](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr)，你的每一台 Mac 都能用。
 
 ## 可以用來做什麼
 
