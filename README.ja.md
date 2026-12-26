@@ -12,7 +12,7 @@ Claudeのアカウントを2つでも3つでも、それぞれ別のウインド
 
 7日間は無料で、ライセンスキーも不要です。その後は[US$19の買い切り](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr)で、お持ちのすべてのMacで使えます。
 
-> アプリの表示は、現在は繁体字中国語です。公式サイトとブラウザ版デモは日本語で読めます。下の画面には日本語の説明を付けています。
+> アプリは英語、日本語、繁体字中国語に対応し、macOSの言語に合わせて表示されます。下の画面は英語表示です。
 
 ## できること
 
@@ -60,7 +60,7 @@ Claudeのアカウントを2つでも3つでも、それぞれ別のウインド
 
 ## インストール
 
-1. [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest)から`Briareus-1.0.7.dmg`をダウンロードします。
+1. [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest)から`Briareus-1.0.8.dmg`をダウンロードします。
 2. Briareusを「アプリケーション」へドラッグして開きます。試用は自動で始まります。
 3. アカウントを追加して名前を付け、開いたウインドウでログインします。
 

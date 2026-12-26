@@ -12,7 +12,7 @@ When you move from one account to another, your Claude Code sessions come with y
 
 Free for 7 days with no license key. Then [US$19 once](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr), for every Mac you own.
 
-> The app is in Traditional Chinese for now. The website, guide and browser demo are in English. The screenshots below have English captions.
+> The app is in English, Japanese and Traditional Chinese, and follows your macOS language.
 
 ## What you can do with it
 
@@ -60,7 +60,7 @@ Name an account, press add, sign in. The menu bar shows how much of the week eac
 
 ## Install
 
-1. Download `Briareus-1.0.7.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
+1. Download `Briareus-1.0.8.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
 2. Drag Briareus into Applications and open it. The trial starts by itself.
 3. Add an account, give it a name, and sign in in the window that opens.
 
