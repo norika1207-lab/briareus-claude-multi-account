@@ -1,6 +1,6 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a></p>
 
-<p align="center"><a href="https://briareus.argonixy.com/"><img src="images/hero-ja.png" alt="Briareusは1台のMacで複数のClaudeアカウントを同時に開けます" width="100%"></a></p>
+<p align="center"><a href="https://briareus.argonixy.com/ja/"><img src="images/hero-ja.png" alt="Briareusは1台のMacで複数のClaudeアカウントを同時に開けます" width="100%"></a></p>
 
 # Briareus：1台のMacで複数のClaudeアカウントを同時に使う
 
@@ -8,11 +8,11 @@ Claudeのアカウントを2つでも3つでも、それぞれ別のウインド
 
 別のアカウントへ移るときは、Claude Codeのセッションをまとめて引き継げます。どのセッションが利用枠を使っているかも確認できます。
 
-### [macOS版をダウンロード](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) · [ブラウザで試す](https://briareus.argonixy.com/demo.html) · [公式サイト](https://briareus.argonixy.com/)
+### [macOS版をダウンロード](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) · [ブラウザで試す](https://briareus.argonixy.com/ja/demo.html) · [公式サイト](https://briareus.argonixy.com/ja/)
 
 7日間は無料で、ライセンスキーも不要です。その後は[US$19の買い切り](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr)で、お持ちのすべてのMacで使えます。
 
-> アプリ、公式サイト、ブラウザ版デモの表示は、現在は繁体字中国語です。下の画面には日本語の説明を付けています。
+> アプリの表示は、現在は繁体字中国語です。公式サイトとブラウザ版デモは日本語で読めます。下の画面には日本語の説明を付けています。
 
 ## できること
 

@@ -12,7 +12,7 @@ When you move from one account to another, your Claude Code sessions come with y
 
 Free for 7 days with no license key. Then [US$19 once](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr), for every Mac you own.
 
-> The app, the website and the browser demo are currently in Traditional Chinese. The screenshots below have English captions.
+> The app is in Traditional Chinese for now. The website, guide and browser demo are in English. The screenshots below have English captions.
 
 ## What you can do with it
 

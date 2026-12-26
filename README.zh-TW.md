@@ -1,6 +1,6 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a></p>
 
-<p align="center"><a href="https://briareus.argonixy.com/"><img src="images/hero-zh.png" alt="Briareus 在同一台 Mac 同時開多個 Claude 帳號" width="100%"></a></p>
+<p align="center"><a href="https://briareus.argonixy.com/zh/"><img src="images/hero-zh.png" alt="Briareus 在同一台 Mac 同時開多個 Claude 帳號" width="100%"></a></p>
 
 # Briareus：同一台 Mac 同時開多個 Claude 帳號
 
@@ -8,7 +8,7 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 
 換到另一個帳號時，Claude Code 的 Session 整個帶著走，也看得到是哪個 Session 在扣你的額度。
 
-### [下載 macOS 版](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) · [在網頁上試玩](https://briareus.argonixy.com/demo.html) · [官方網站](https://briareus.argonixy.com/)
+### [下載 macOS 版](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) · [在網頁上試玩](https://briareus.argonixy.com/zh/demo.html) · [官方網站](https://briareus.argonixy.com/zh/)
 
 免費試用 7 天，不用授權碼。之後 [US$19 買斷](https://buy.polar.sh/polar_cl_XXM8cJcVojYN6kgirEtQOX2W1pFQzrQuhmPn40OdYCr)，你的每一台 Mac 都能用。
 
@@ -62,7 +62,7 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 2. 把 Briareus 拖進「應用程式」再打開，試用會自動開始。
 3. 新增帳號、取名字，在打開的視窗裡登入。
 
-支援 macOS 12 以上，Apple 晶片和 Intel 都可以。App 已簽章並通過 Apple 公證。完整步驟看[使用教學](https://briareus.argonixy.com/guide.html)。
+支援 macOS 12 以上，Apple 晶片和 Intel 都可以。App 已簽章並通過 Apple 公證。完整步驟看[使用教學](https://briareus.argonixy.com/zh/guide.html)。
 
 ## 常見問題
 
