@@ -1,3 +1,5 @@
+> **主要頁面已經搬到 [norika1207-lab/Briareus](https://github.com/norika1207-lab/Briareus/blob/main/README.zh-TW.md)。** 這裡的下載一樣可以用。
+
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a></p>
 
 <p align="center"><a href="https://briareus.argonixy.com/zh/"><img src="images/hero-zh.png" alt="Briareus 在同一台 Mac 同時開多個 Claude 帳號" width="100%"></a></p>

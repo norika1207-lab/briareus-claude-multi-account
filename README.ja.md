@@ -1,3 +1,5 @@
+> **メインのページは[norika1207-lab/Briareus](https://github.com/norika1207-lab/Briareus/blob/main/README.ja.md)に移りました。** ここからのダウンロードも引き続き使えます。
+
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a></p>
 
 <p align="center"><a href="https://briareus.argonixy.com/ja/"><img src="images/hero-ja.png" alt="Briareusは1台のMacで複数のClaudeアカウントを同時に開けます" width="100%"></a></p>

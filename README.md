@@ -1,3 +1,5 @@
+> **The main page is now [norika1207-lab/Briareus](https://github.com/norika1207-lab/Briareus).** Downloads here still work.
+
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a></p>
 
 <p align="center"><a href="https://briareus.argonixy.com/"><img src="images/hero-en.png" alt="Briareus runs multiple Claude accounts at the same time on one Mac" width="100%"></a></p>
