@@ -18,12 +18,19 @@ Free for 7 days with no license key. Then [US$19 once](https://buy.polar.sh/pola
 
 | You want to | Briareus |
 |---|---|
+| Keep each client's work in its own Claude account | Ties a client's folders to one account, stops a Claude Code message sent there from another one, and makes a page per client each month |
 | Use a work Claude account and a personal one at the same time | Opens each account in its own window with a separate login |
 | Switch to another account without losing your place | Moves the whole account's Claude Code sessions, with sub-sessions and sidebar groups |
 | Find out why your Claude usage goes up while you are away | Shows each session's share, and whether you or a scheduled wake-up triggered it |
 | Stop one session from draining two accounts | Lets only one account use a Claude Code session at a time |
 | Keep a second Claude you already set up by hand | Finds it and takes it over, without moving files or signing in again |
 | Get memory and disk space back | Shows memory and CPU per account, and cleans old caches and finished worktrees |
+
+## One Claude account per client
+
+<img src="images/clients.webp" alt="Clients page in Briareus: each client, its Claude account, prompts, active hours and usage" width="100%">
+
+Pick a client's folders and the account they belong to. If you send from another account in there, Briareus stops the message first. At the end of the month, export a page per client with days, active hours and what was worked on. It covers Claude Code on this Mac.
 
 ## One session should not drain two accounts
 
@@ -64,7 +71,25 @@ Name an account, press add, sign in. Each account shows its email address and ho
 2. Drag Briareus into Applications and open it. The trial starts by itself.
 3. Add an account, give it a name, and sign in in the window that opens.
 
+With [Homebrew](https://github.com/norika1207-lab/homebrew-tap):
+
+```bash
+brew install --cask norika1207-lab/tap/briareus
+```
+
 Works on macOS 12 or later, on Apple silicon and Intel. The app is signed and notarized by Apple.
+
+## Guides
+
+- [Two Claude accounts on one Mac at the same time, by hand](https://briareus.argonixy.com/two-claude-accounts-on-one-mac.html)
+- [How to switch accounts in Claude Code](https://briareus.argonixy.com/claude-code-switch-account.html)
+- [CLAUDE_CONFIG_DIR explained](https://briareus.argonixy.com/claude-config-dir.html)
+- [Claude Code sessions or history disappeared](https://briareus.argonixy.com/claude-code-sessions-disappeared.html)
+- [Move a Claude Code session to another computer](https://briareus.argonixy.com/claude-code-move-session-to-another-computer.html)
+- [Why Claude usage goes down by itself](https://briareus.argonixy.com/session-charged-twice.html)
+- [Several Codex accounts on one computer](https://briareus.argonixy.com/codex-multiple-accounts.html)
+- [Claude Code hours per client](https://briareus.argonixy.com/claude-code-time-tracking-per-client.html)
+- [CC Switch or Briareus?](https://briareus.argonixy.com/cc-switch-vs-briareus.html)
 
 ## Questions
 

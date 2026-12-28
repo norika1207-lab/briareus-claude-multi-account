@@ -16,12 +16,19 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 
 | 你想要 | Briareus |
 |---|---|
+| 每個客戶用自己的 Claude 帳號 | 客戶的資料夾綁定一個帳號，從別的帳號在那裡送出 Claude Code 訊息會先擋下，每月一份客戶報表 |
 | 工作和私人的 Claude 帳號同時開著 | 每個帳號一個視窗，各自登入 |
 | 換帳號，工作不中斷 | 整個帳號的 Claude Code Session 帶過去，子 Session 和側邊欄分組都保留 |
 | 查出沒在用，額度為什麼一直掉 | 列出每個 Session 占多少，是你下的指令，還是定時喚醒 |
 | 避免同一個 Session 扣兩個帳號 | 同一個 Claude Code Session，同一時間只有一個帳號能用 |
 | 保留之前自己做的 Claude 雙開 | 自動找出來接手，不搬檔案，不用重新登入 |
 | 拿回記憶體和硬碟空間 | 看每個帳號的記憶體和 CPU，清掉舊快取和用完的工作副本 |
+
+## 每個客戶一個 Claude 帳號
+
+<img src="images/clients.webp" alt="Briareus 的客戶頁：每個客戶、對應的 Claude 帳號、訊息數、工作時間和用量" width="100%">
+
+選好客戶的資料夾和對應的帳號。在那裡從別的帳號送出訊息時，Briareus 會先擋下。月底可以匯出每個客戶一頁的報表，有日期、工作時間和做了哪些事。範圍是這台 Mac 上的 Claude Code。
 
 ## 同一個 Session，不該讓兩個帳號一起扣額度
 
@@ -62,7 +69,25 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 2. 把 Briareus 拖進「應用程式」再打開，試用會自動開始。
 3. 新增帳號、取名字，在打開的視窗裡登入。
 
+也可以用 [Homebrew](https://github.com/norika1207-lab/homebrew-tap) 安裝：
+
+```bash
+brew install --cask norika1207-lab/tap/briareus
+```
+
 支援 macOS 12 以上，Apple 晶片和 Intel 都可以。App 已簽章並通過 Apple 公證。完整步驟看[使用教學](https://briareus.argonixy.com/zh/guide.html)。
+
+## 教學文章
+
+- [自己動手：一台 Mac 同時用兩個 Claude 帳號](https://briareus.argonixy.com/zh/two-claude-accounts-on-one-mac.html)
+- [Claude Code 怎麼換帳號](https://briareus.argonixy.com/zh/claude-code-switch-account.html)
+- [CLAUDE_CONFIG_DIR 怎麼用](https://briareus.argonixy.com/zh/claude-config-dir.html)
+- [Claude Code 對話紀錄不見了](https://briareus.argonixy.com/zh/claude-code-sessions-disappeared.html)
+- [把 Claude Code 對話搬到另一台電腦](https://briareus.argonixy.com/zh/claude-code-move-session-to-another-computer.html)
+- [Claude 額度為什麼自己一直掉](https://briareus.argonixy.com/zh/session-charged-twice.html)
+- [一台電腦用好幾個 Codex 帳號](https://briareus.argonixy.com/zh/codex-multiple-accounts.html)
+- [每個客戶的 Claude Code 時數](https://briareus.argonixy.com/zh/claude-code-time-tracking-per-client.html)
+- [CC Switch 還是 Briareus？](https://briareus.argonixy.com/zh/cc-switch-vs-briareus.html)
 
 ## 常見問題
 
