@@ -60,7 +60,7 @@ Claudeのアカウントを2つでも3つでも、それぞれ別のウインド
 
 ## インストール
 
-1. [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest)から`Briareus-1.0.10.dmg`をダウンロードします。
+1. [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest)から`Briareus-1.0.11.dmg`をダウンロードします。
 2. Briareusを「アプリケーション」へドラッグして開きます。試用は自動で始まります。
 3. アカウントを追加して名前を付け、開いたウインドウでログインします。
 

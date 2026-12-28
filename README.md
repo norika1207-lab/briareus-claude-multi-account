@@ -60,7 +60,7 @@ Name an account, press add, sign in. Each account shows its email address and ho
 
 ## Install
 
-1. Download `Briareus-1.0.10.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
+1. Download `Briareus-1.0.11.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
 2. Drag Briareus into Applications and open it. The trial starts by itself.
 3. Add an account, give it a name, and sign in in the window that opens.
 
