@@ -39,13 +39,13 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 
 <img src="images/sessions.webp" alt="在帳號之間搬移或共用 Claude Code Session" width="100%">
 
-可以只挑幾個，也可以整個帳號一次帶過去。子 Session 的上下層和側邊欄分組照原樣，搬完會逐一核對，少了哪個直接列出來。
+先選 Session 從哪個帳號拿，勾幾個或全選，再按目標帳號旁邊的「送過去」。想兩邊都看得到就按「同步」。過程有進度條。子 Session 的上下層和側邊欄分組照原樣，搬完會逐一核對，少了哪個直接列出來。
 
 ## 所有帳號放在一起管理
 
 <img src="images/accounts.webp" alt="在一個 macOS App 裡管理多個 Claude、Codex、Grok 帳號" width="100%">
 
-取個名字、按新增、登入，就完成了。選單列隨時看得到每個帳號這週用了多少。
+取個名字、按新增、登入，就完成了。每個帳號都寫著 Email 和還剩多少額度，一看就知道該開哪一個。選單列也看得到每個帳號本週還剩多少。
 
 ## 各 App 支援的功能
 
@@ -58,7 +58,7 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 
 ## 安裝
 
-1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.0.8.dmg`。
+1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.0.10.dmg`。
 2. 把 Briareus 拖進「應用程式」再打開，試用會自動開始。
 3. 新增帳號、取名字，在打開的視窗裡登入。
 

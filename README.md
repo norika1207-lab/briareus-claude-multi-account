@@ -41,13 +41,13 @@ Green is what you asked for. Red is a scheduled wake-up. Yellow is a background 
 
 <img src="images/sessions.webp" alt="Move or share Claude Code sessions between accounts" width="100%">
 
-Pick a few sessions or take the whole account. Sub-sessions stay under their parents and sidebar groups keep their order. Afterwards Briareus checks the result and lists anything missing.
+Choose the account the sessions come from, tick a few or select all, then press Send beside the account they should go to. Press Sync instead to keep them visible on both sides. A progress bar shows how far it has got. Sub-sessions stay under their parents and sidebar groups keep their order. Afterwards Briareus checks the result and lists anything missing.
 
 ## Every account in one place
 
 <img src="images/accounts.webp" alt="Several Claude, Codex and Grok accounts in one macOS app" width="100%">
 
-Name an account, press add, sign in. The menu bar shows how much of the week each account has used.
+Name an account, press add, sign in. Each account shows its email address and how much is left, so you can tell which one to open. The menu bar shows what is left of the week for each account.
 
 ## What works with which app
 
@@ -60,7 +60,7 @@ Name an account, press add, sign in. The menu bar shows how much of the week eac
 
 ## Install
 
-1. Download `Briareus-1.0.8.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
+1. Download `Briareus-1.0.10.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
 2. Drag Briareus into Applications and open it. The trial starts by itself.
 3. Add an account, give it a name, and sign in in the window that opens.
 
