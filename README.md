@@ -23,6 +23,7 @@ Free for 7 days with no license key. Then [US$19 once](https://buy.polar.sh/pola
 | Keep each client's work in its own Claude account | Ties a client's folders to one account, stops a Claude Code message sent there from another one, and makes a page per client each month |
 | Use a work Claude account and a personal one at the same time | Opens each account in its own window with a separate login |
 | Switch to another account without losing your place | Moves the whole account's Claude Code sessions, with sub-sessions and sidebar groups |
+| Carry on the same work on another Mac | Pairs two Macs once, then sessions that fell behind catch up by themselves |
 | Find out why your Claude usage goes up while you are away | Shows each session's share, and whether you or a scheduled wake-up triggered it |
 | Stop one session from draining two accounts | Lets only one account use a Claude Code session at a time |
 | Keep a second Claude you already set up by hand | Finds it and takes it over, without moving files or signing in again |
@@ -64,12 +65,13 @@ Name an account, press add, sign in. Each account shows its email address and ho
 |---|---|---|---|
 | Several accounts open at once | Yes | Yes | Yes |
 | Move sessions between accounts | Yes | No | No |
+| Sync sessions between two Macs | Yes | No | No |
 | Quota protection | Yes | No | No |
 | Usage per session | Yes | No | No |
 
 ## Install
 
-1. Download `Briareus-1.0.11.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
+1. Download `Briareus-1.1.0.dmg` from [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest).
 2. Drag Briareus into Applications and open it. The trial starts by itself.
 3. Add an account, give it a name, and sign in in the window that opens.
 

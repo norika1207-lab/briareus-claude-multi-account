@@ -21,6 +21,7 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 | 每個客戶用自己的 Claude 帳號 | 客戶的資料夾綁定一個帳號，從別的帳號在那裡送出 Claude Code 訊息會先擋下，每月一份客戶報表 |
 | 工作和私人的 Claude 帳號同時開著 | 每個帳號一個視窗，各自登入 |
 | 換帳號，工作不中斷 | 整個帳號的 Claude Code Session 帶過去，子 Session 和側邊欄分組都保留 |
+| 在另一台 Mac 接著做 | 兩台配對一次，落後的 Session 會自動補上 |
 | 查出沒在用，額度為什麼一直掉 | 列出每個 Session 占多少，是你下的指令，還是定時喚醒 |
 | 避免同一個 Session 扣兩個帳號 | 同一個 Claude Code Session，同一時間只有一個帳號能用 |
 | 保留之前自己做的 Claude 雙開 | 自動找出來接手，不搬檔案，不用重新登入 |
@@ -62,12 +63,13 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 |---|---|---|---|
 | 同時開多個帳號 | 可以 | 可以 | 可以 |
 | 在帳號之間搬 Session | 可以 | 不行 | 不行 |
+| 兩台 Mac 同步 Session | 可以 | 不行 | 不行 |
 | 額度保護 | 可以 | 不行 | 不行 |
 | 每個 Session 的用量 | 可以 | 不行 | 不行 |
 
 ## 安裝
 
-1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.0.11.dmg`。
+1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.1.0.dmg`。
 2. 把 Briareus 拖進「應用程式」再打開，試用會自動開始。
 3. 新增帳號、取名字，在打開的視窗裡登入。
 
