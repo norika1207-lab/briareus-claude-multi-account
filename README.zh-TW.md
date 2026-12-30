@@ -69,7 +69,7 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 
 ## 安裝
 
-1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.1.0.dmg`。
+1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.2.0.dmg`。
 2. 把 Briareus 拖進「應用程式」再打開，試用會自動開始。
 3. 新增帳號、取名字，在打開的視窗裡登入。
 
