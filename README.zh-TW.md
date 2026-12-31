@@ -62,14 +62,14 @@ Claude 雙開、三開都可以。每個帳號有自己的視窗和登入，不�
 | | Claude | Codex | Grok |
 |---|---|---|---|
 | 同時開多個帳號 | 可以 | 可以 | 可以 |
-| 在帳號之間搬 Session | 可以 | 不行 | 不行 |
-| 兩台 Mac 同步 Session | 可以 | 不行 | 不行 |
-| 額度保護 | 可以 | 不行 | 不行 |
+| 在帳號之間搬 Session | 可以 | 可以 | 不行 |
+| 兩台 Mac 同步 Session | 可以 | 可以 | 不行 |
+| 額度保護 | 可以 | 可以 | 不行 |
 | 每個 Session 的用量 | 可以 | 不行 | 不行 |
 
 ## 安裝
 
-1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.2.0.dmg`。
+1. 到 [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest) 下載 `Briareus-1.3.0.dmg`。
 2. 把 Briareus 拖進「應用程式」再打開，試用會自動開始。
 3. 新增帳號、取名字，在打開的視窗裡登入。
 

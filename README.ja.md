@@ -64,14 +64,14 @@ Claudeのアカウントを2つでも3つでも、それぞれ別のウインド
 | | Claude | Codex | Grok |
 |---|---|---|---|
 | 複数アカウントを同時に開く | 対応 | 対応 | 対応 |
-| アカウント間のセッション移動 | 対応 | 未対応 | 未対応 |
-| 2台のMacでセッションを同期 | 対応 | 未対応 | 未対応 |
-| 利用枠の保護 | 対応 | 未対応 | 未対応 |
+| アカウント間のセッション移動 | 対応 | 対応 | 未対応 |
+| 2台のMacでセッションを同期 | 対応 | 対応 | 未対応 |
+| 利用枠の保護 | 対応 | 対応 | 未対応 |
 | セッション別の使用量 | 対応 | 未対応 | 未対応 |
 
 ## インストール
 
-1. [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest)から`Briareus-1.2.0.dmg`をダウンロードします。
+1. [Releases](https://github.com/norika1207-lab/briareus-claude-multi-account/releases/latest)から`Briareus-1.3.0.dmg`をダウンロードします。
 2. Briareusを「アプリケーション」へドラッグして開きます。試用は自動で始まります。
 3. アカウントを追加して名前を付け、開いたウインドウでログインします。
 
